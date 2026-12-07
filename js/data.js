@@ -9,10 +9,10 @@ const SITE = {
   // ── Personal Info ──────────────────────────────────────────
   name: "Devodita Chakravarty",
   taglines: [
-    "Safe Autonomy & Robot Learning",
+    "Safe Autonomy & Runtime Verification",
     "Belief-Space Planning & Control",
-    "Runtime Verification & Computer Vision",
-    "IIT Kharagpur · TUM · IIT Madras",
+    "Computer Vision & Generative Models",
+    "IIT Kharagpur · IIT Madras",
   ],
   bio: `I am a final-year Dual Degree (B.Tech + M.Tech) student in Mechanical Engineering
     at <a href="https://iitkgp.ac.in" target="_blank">IIT Kharagpur</a>, with a Minor in Computer Science
@@ -50,7 +50,6 @@ const SITE = {
     I am applying for PhD programs to advance safe, perception-driven, and learning-based autonomy.`,
   profilePhoto: "assets/profile.jpeg",
   email: "devoditac@gmail.com",
-  phone: "+91-7319158229",
 
   // ── Social Links ───────────────────────────────────────────
   socials: [
@@ -58,7 +57,6 @@ const SITE = {
     { platform: "LinkedIn", url: "https://linkedin.com/in/devodita",     icon: "linkedin" },
     { platform: "Scholar",  url: "https://scholar.google.com/citations?user=4FhRmR4AAAAJ", icon: "graduation-cap" },
     { platform: "Email",    url: "mailto:devoditac@gmail.com",           icon: "envelope" },
-    { platform: "Phone",    url: "tel:+917319158229",                    icon: "phone" },
   ],
 
   // ── Publications ───────────────────────────────────────────
