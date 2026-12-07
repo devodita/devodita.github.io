@@ -37,9 +37,9 @@ const SITE = {
     <br><br>
 
     Previously, I interned at <strong>Adobe Research India</strong> on asset-guided generative design
-    and constraint-specific evaluation, collaborated with
+    and constraint specific evaluation, collaborated with
     <a href="https://engineering.tamu.edu/cse/profiles/lyu-yiwei.html" target="_blank">Prof.&nbsp;Yiwei&nbsp;Lyu</a>
-    at Texas A&amp;M University on clarity-aware belief-space MPC, and worked at CMU's
+    at Texas A&amp;M University on clarity aware belief-space MPC, and worked at CMU's
     <a href="https://drive-lab-cmu.github.io/people/" target="_blank">DRIVE Lab</a>
     with <a href="https://www.ri.cmu.edu/ri-faculty/john-m-dolan/" target="_blank">Prof.&nbsp;John&nbsp;Dolan</a>
     on interactive autonomous driving (ICRA 2026). For my Bachelor's Thesis, I worked with
@@ -47,7 +47,7 @@ const SITE = {
 
     <br><br>
 
-    I am applying for PhD programs to advance safe, perception-driven, and learning-based autonomy.`,
+    I am applying for PhD programs to advance safe, perception driven, and learning based autonomy.`,
   profilePhoto: "assets/profile.jpeg",
   email: "devoditac@gmail.com",
 
@@ -97,7 +97,6 @@ const SITE = {
       venue: "Under Internal Review at Adobe Research (2026)",
       year: 2026,
       status: "review",
-      note: "First Inventor",
       links: {},
     },
     {
@@ -143,7 +142,7 @@ const SITE = {
       location: "Munich, Germany",
       dates: "Jul 2026 \u2013 Dec 2026",
       bullets: [
-        "Developing persistent, scalable temporal-logic runtime monitoring for rule-compliant autonomous driving in dynamic traffic.",
+        "Developing persistent, scalable temporal logic runtime monitoring for rule compliant autonomous driving in dynamic traffic.",
         "Integrating structured scenario knowledge directly into verification checks to avoid redundant computation across planning cycles.",
         "Benchmarking runtime efficiency and scalability across interactive traffic scenarios in CommonRoad.",
       ],
@@ -156,7 +155,7 @@ const SITE = {
       dates: "May 2026 \u2013 Jul 2026",
       bullets: [
         "Built an agentic pipeline for asset-guided design generation with iterative feedback and automated refinement.",
-        "Designed constraint-specific evaluation frameworks to verify layout, typography, asset fidelity, and brand adherence.",
+        "Designed constraint specific evaluation frameworks to verify layout, typography, asset fidelity, and brand adherence.",
         "Work resulted in two invention disclosures currently under internal review at Adobe Research.",
       ],
     },
@@ -167,9 +166,9 @@ const SITE = {
       location: "College Station, USA (Remote)",
       dates: "Sep 2025 \u2013 Sep 2026",
       bullets: [
-        "Developed a belief-space MPC framework coupling multistep information planning with clarity-adaptive CVaR safety barriers.",
-        "Modeled informational clarity endogenously via Riccati covariance recursion, yielding self-terminating probing without heuristic mode switching.",
-        "Established formal regret bounds on uncertainty-aware conservatism and validated 91.8% task success across 4,000 interactive simulations.",
+        "Developed a belief-space MPC framework coupling multistep information planning with clarity adaptive CVaR safety barriers.",
+        "Modeled informational clarity endogenously via Riccati covariance recursion, yielding self terminating probing without heuristic mode switching.",
+        "Established formal regret bounds on uncertainty aware conservatism and validated 91.8% task success across 4,000 interactive simulations.",
       ],
     },
     {
@@ -180,7 +179,7 @@ const SITE = {
       dates: "Jul 2025 \u2013 Apr 2026",
       bullets: [
         "Tackled source-free video action recognition under real-world deployment distribution shifts.",
-        "Paired video captioning with text-to-video diffusion models in a teacher-student pipeline to synthesize target-domain supervision online.",
+        "Paired video captioning with text-to-video diffusion models in a teacher-student pipeline to synthesize target domain supervision online.",
         "Outperformed existing video test-time adaptation baselines across standard domain-shift benchmarks.",
       ],
     },
@@ -192,7 +191,7 @@ const SITE = {
       dates: "Nov 2024 \u2013 Sep 2025",
       bullets: [
         "Created a hierarchical Bayesian belief model for multimodal human intent inference in interactive driving scenarios.",
-        "Combined risk-aware active probing with CVaR-constrained covariance steering to safely disambiguate and influence nearby human drivers.",
+        "Combined risk aware active probing with CVaR constrained covariance steering to safely disambiguate and influence nearby human drivers.",
         "Achieved a 96% merge success rate with lower decision latency across 1,000+ simulations; published as first author at ICRA 2026.",
       ],
     },
@@ -204,7 +203,7 @@ const SITE = {
       dates: "Oct 2024 \u2013 Jan 2025",
       bullets: [
         "Investigated video diffusion and transformer architectures for controllable video editing and camera trajectory control.",
-        "Combined 2D Gaussian image representations with the Segment Anything Model (SAM) for structured, object-level editing.",
+        "Combined 2D Gaussian image representations with the Segment Anything Model (SAM) for structured, object level editing.",
       ],
     },
     {
@@ -284,13 +283,13 @@ const SITE = {
 
   // ── Awards ─────────────────────────────────────────────────
   awards: [
-    "IIT Kharagpur Semester Away Research Grant (EUR 1,500/month + airfare) — Master's thesis research at TUM (2026)",
-    "IIT KGP Foundation Summer Research Scholarship (USD 5,000) — Summer research at Carnegie Mellon University (2025)",
-    "Bhalodia-Khetan Summer Research Award — Ranked 1st in Engineering Research among 220 interns at IIT Gandhinagar",
-    "2nd Place, Hardware Modelling (IIT Kharagpur GC 2026) — Built MIRA, an autonomous hospital-assistance robot",
-    "5th Place, Hardware Modelling (IIT Kharagpur GC 2025) — Built ELSA, an elderly-assistance robot with fall detection",
-    "Certificate of Merit — Top 1% among 2,500 participants in AI4ICPS (IIT Kharagpur) & TCS iON",
-    "Smart India Hackathon 2023 Finalist — CNN-based dermatological screening solution",
+    "IIT Kharagpur Semester Away Research Grant (EUR 1,500/month + airfare) - Master's thesis research at TUM (2026)",
+    "IIT KGP Foundation Summer Research Scholarship (USD 5,000) - Summer research at Carnegie Mellon University (2025)",
+    "Bhalodia-Khetan Summer Research Award - Ranked 1st in Engineering Research among 220 interns at IIT Gandhinagar",
+    "2nd Place, Hardware Modelling (IIT Kharagpur GC 2026) - Built MIRA, an autonomous hospital-assistance robot",
+    "5th Place, Hardware Modelling (IIT Kharagpur GC 2025) - Built ELSA, an elderly-assistance robot with fall detection",
+    "Certificate of Merit - Top 1% among 2,500 participants in AI4ICPS (IIT Kharagpur) & TCS iON",
+    "Smart India Hackathon 2023 Finalist - CNN-based dermatological screening solution",
     "Qualified JEE Advanced 2022 (Top 1% nationwide) & Pre-Regional Mathematical Olympiad (PRMO) 2020",
   ],
 
