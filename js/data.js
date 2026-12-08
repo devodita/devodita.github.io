@@ -283,11 +283,12 @@ const SITE = {
 
   // ── Awards ─────────────────────────────────────────────────
   awards: [
-    "IIT Kharagpur Semester Away Research Grant (EUR 1,500/month + airfare) - Master's thesis research at TUM (2026)",
-    "IIT KGP Foundation Summer Research Scholarship (USD 5,000) - Summer research at Carnegie Mellon University (2025)",
+    // "IIT Kharagpur Semester Away Research Grant (EUR 1,500/month + airfare) - Master's thesis research at TUM (2026)",
+    // "IIT KGP Foundation Summer Research Scholarship (USD 5,000) - Summer research at Carnegie Mellon University (2025)",
+    "Awarded Research Scholarships for Summer Research (2025, CMU) and Semester Away Project (2026, TUM)",
     "Bhalodia-Khetan Summer Research Award - Ranked 1st in Engineering Research among 220 interns at IIT Gandhinagar",
-    "2nd Place, Hardware Modelling (IIT Kharagpur GC 2026) - Built MIRA, an autonomous hospital-assistance robot",
-    "5th Place, Hardware Modelling (IIT Kharagpur GC 2025) - Built ELSA, an elderly-assistance robot with fall detection",
+    // "2nd Place, Hardware Modelling (IIT Kharagpur GC 2026) - Built MIRA, an autonomous hospital-assistance robot",
+    // "5th Place, Hardware Modelling (IIT Kharagpur GC 2025) - Built ELSA, an elderly-assistance robot with fall detection",
     "Certificate of Merit - Top 1% among 2,500 participants in AI4ICPS (IIT Kharagpur) & TCS iON",
     "Smart India Hackathon 2023 Finalist - CNN-based dermatological screening solution",
     "Qualified JEE Advanced 2022 (Top 1% nationwide) & Pre-Regional Mathematical Olympiad (PRMO) 2020",
